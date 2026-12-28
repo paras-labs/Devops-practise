@@ -1,1 +1,2 @@
-This is my first file
+This is my first file 
+Now i am changing the file for the commit to learn the Git
